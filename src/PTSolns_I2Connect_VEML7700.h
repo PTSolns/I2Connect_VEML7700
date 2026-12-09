@@ -16,7 +16,7 @@ public:
     static const uint8_t VEML7700_CMD_POWER_SAVING = 0x03;
     static const uint8_t VEML7700_CMD_ALS_DATA = 0x04;
 
-    PTSOLNS_I2CONNECT_VEML7700();
+    PTSolns_I2Connect_VEML7700();
 
     bool begin(TwoWire &wirePort = Wire, uint8_t i2cAddress = DEFAULT_I2C_ADDRESS, uint32_t i2cClock = DEFAULT_I2C_CLOCK);
 
