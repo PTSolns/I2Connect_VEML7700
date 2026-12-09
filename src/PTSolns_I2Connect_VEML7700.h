@@ -4,7 +4,7 @@
 #include <Arduino.h>
 #include <Wire.h>
 
-class PTSOLNS_I2CONNECT_VEML7700 {
+class PTSolns_I2Connect_VEML7700 {
 public:
     static const uint8_t DEFAULT_I2C_ADDRESS = 0x10;
     static const uint32_t DEFAULT_I2C_CLOCK = 100000UL;
