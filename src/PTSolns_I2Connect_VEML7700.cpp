@@ -1,13 +1,13 @@
-#include "PTSOLNS_I2CONNECT_VEML7700.h"
+#include "PTSolns_I2Connect_VEML7700.h"
 
-PTSOLNS_I2CONNECT_VEML7700::PTSOLNS_I2CONNECT_VEML7700() {
+PTSolns_I2Connect_VEML7700::PTSolns_I2Connect_VEML7700() {
     _wire = &Wire;
     _i2cAddress = DEFAULT_I2C_ADDRESS;
     _i2cClock = DEFAULT_I2C_CLOCK;
     _resolution = 0.0573; // Default resolution for Gain=1/8, IT=100ms
 }
 
-bool PTSOLNS_I2CONNECT_VEML7700::begin(TwoWire &wirePort, uint8_t i2cAddress, uint32_t i2cClock) {
+bool PTSolns_I2Connect_VEML7700::begin(TwoWire &wirePort, uint8_t i2cAddress, uint32_t i2cClock) {
     _wire = &wirePort;
     setI2CAddress(i2cAddress); 
     _i2cClock = i2cClock;
@@ -28,23 +28,23 @@ bool PTSOLNS_I2CONNECT_VEML7700::begin(TwoWire &wirePort, uint8_t i2cAddress, ui
     return true;
 }
 
-void PTSOLNS_I2CONNECT_VEML7700::setI2CAddress(uint8_t i2cAddress) {
+void PTSolns_I2Connect_VEML7700::setI2CAddress(uint8_t i2cAddress) {
     _i2cAddress = i2cAddress;
 }
 
-void PTSOLNS_I2CONNECT_VEML7700::setI2CClock(uint32_t i2cClock) {
+void PTSolns_I2Connect_VEML7700::setI2CClock(uint32_t i2cClock) {
     _i2cClock = i2cClock;
     if (_wire) {
         _wire->setClock(_i2cClock);
     }
 }
 
-bool PTSOLNS_I2CONNECT_VEML7700::isConnected() {
+bool PTSolns_I2Connect_VEML7700::isConnected() {
     _wire->beginTransmission(_i2cAddress);
     return (_wire->endTransmission() == 0);
 }
 
-bool PTSOLNS_I2CONNECT_VEML7700::configure(uint16_t configValue) {
+bool PTSolns_I2Connect_VEML7700::configure(uint16_t configValue) {
     _wire->beginTransmission(_i2cAddress);
     _wire->write(VEML7700_CMD_ALS_CONF);
     
@@ -55,7 +55,7 @@ bool PTSOLNS_I2CONNECT_VEML7700::configure(uint16_t configValue) {
     return (_wire->endTransmission() == 0);
 }
 
-float PTSOLNS_I2CONNECT_VEML7700::readLux() {
+float PTSolns_I2Connect_VEML7700::readLux() {
     _wire->beginTransmission(_i2cAddress);
     _wire->write(VEML7700_CMD_ALS_DATA);
     
