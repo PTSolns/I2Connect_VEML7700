@@ -31,7 +31,7 @@ The following modules are part of the *I2Connect* Series:
 * [**EEPROM**](https://ptsolns.com/products/i2connect-eeprom) — 2Mbit Memory
 * [**Buttons**](https://github.com/PTSolns/I2Connect_Buttons) — User Input via 4x4 Matrix of Buttons
 * [**Digit Display**](https://github.com/PTSolns/I2Connect_Digit_Display) — 2x 7-Segment Displays
-* [**ICp-20100**](https://github.com/PTSolns/I2Connect_ICP-20100) — Pressure & Temperature 
+* [**ICP-20100**](https://github.com/PTSolns/I2Connect_ICP-20100) — Pressure & Temperature 
 * [**KXTJ3-1057**](https://github.com/PTSolns/I2Connect_KXTJ3-1057) — 3-Axis Accelerometer
 * [**MUX**](https://github.com/PTSolns/I2Connect_MUX) — 4-Channel I2C Multiplexer
 * [**OLED**](https://github.com/PTSolns/I2Connect_OLED) — 0.96" 128x64 OLED Display
