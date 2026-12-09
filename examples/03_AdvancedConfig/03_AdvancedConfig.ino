@@ -22,7 +22,7 @@
 // fully compatible with both 3.3V and 5V microcontroller systems.
 
 #include <Wire.h>
-#include "PTSOLNS_I2CONNECT_VEML7700.h"
+#include <PTSOLNS_I2CONNECT_VEML7700.h>
 
 // User Settings
 const uint32_t SERIAL_BAUD  = 115200; 
