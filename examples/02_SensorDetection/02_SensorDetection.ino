@@ -21,13 +21,13 @@
 // fully compatible with both 3.3V and 5V microcontroller systems.
 
 #include <Wire.h>
-#include <PTSOLNS_I2CONNECT_VEML7700.h>
+#include <PTSolns_I2Connect_VEML7700.h>
 
 // User Settings
 const uint32_t SERIAL_BAUD  = 115200; 
 const uint8_t  I2C_ADDRESS  = 0x10;
 
-PTSOLNS_I2CONNECT_VEML7700 lightSensor;
+PTSolns_I2Connect_VEML7700 lightSensor;
 
 void setup() {
     Serial.begin(SERIAL_BAUD);
