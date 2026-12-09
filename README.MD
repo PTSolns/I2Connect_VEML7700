@@ -29,13 +29,13 @@ The following modules are part of the *I2Connect* Series:
 * [**AHT20**](https://ptsolns.com/products/i2connect-aht20) — Temperature & Humidity
 * [**VEML7700**](https://ptsolns.com/products/i2connect-veml7700) — Light & Lux
 * [**EEPROM**](https://ptsolns.com/products/i2connect-eeprom) — 2Mbit Memory
-* **Buttons** — User Input via 4x4 Matrix of Buttons
-* **Digit Display** — 2x 7-Segment Displays
-* **ICO-20100** — Pressure & Temperature
-* **KXTJ3-1057** — 3-Axis Accelerometer
-* **MUX** — 4-Channel I2C Multiplexer
-* **OLED** — 0.96" 128x64 OLED Display
-* **I2C Doctor** — Improve I2C Bus
+* [**Buttons**](https://github.com/PTSolns/I2Connect_Buttons) — User Input via 4x4 Matrix of Buttons
+* [**Digit Display**](https://github.com/PTSolns/I2Connect_Digit_Display) — 2x 7-Segment Displays
+* [**ICp-20100**](https://github.com/PTSolns/I2Connect_ICP-20100) — Pressure & Temperature 
+* [**KXTJ3-1057**](https://github.com/PTSolns/I2Connect_KXTJ3-1057) — 3-Axis Accelerometer
+* [**MUX**](https://github.com/PTSolns/I2Connect_MUX) — 4-Channel I2C Multiplexer
+* [**OLED**](https://github.com/PTSolns/I2Connect_OLED) — 0.96" 128x64 OLED Display
+* **I2C Extender** — Improve I2C Bus
 * **...and more!**
 
 ---
